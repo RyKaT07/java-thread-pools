@@ -1,0 +1,10 @@
+*.class
+.DS_Store
+.idea/
+*.iml
+out/
+build/
+.vscode/
+
+# team roles PDF kept local only
+docs/team-roles.pdf
