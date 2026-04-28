@@ -1,6 +1,6 @@
-# Project 1 — Thread Pools vs Classical Threads
+# Project 1: Thread Pools vs Classical Threads
 
-Comparative study of high-level concurrency (`ExecutorService` thread pool) versus classical `Runnable` + `Thread` approach. Animation of N bouncing squares — each square moved by a thread (classical) or scheduled task (pool).
+Comparative study of high-level concurrency (`ExecutorService` thread pool) versus classical `Runnable` + `Thread` approach. Animation of N bouncing squares, each square moved by a thread (classical) or scheduled task (pool).
 
 Course: Programowanie Współbieżne w języku JAVA (PWwJJ), Semester 6.
 
@@ -39,11 +39,11 @@ java SquaresWrapper pool
 
 ## Constants
 
-- `N = 300` — number of squares
-- `POOL_SIZE = 4` — pool threads
+- `N = 300` (number of squares)
+- `POOL_SIZE = 4` (pool threads)
 - `side = 10` px
 - step period = `30 ms`
-- canvas = `800 × 600`
+- canvas = `800 x 600`
 
 ## Profiling
 
